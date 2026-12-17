@@ -1,6 +1,6 @@
 {
   "format": "definitivo-db-snapshot-v5",
-  "created_at": "2026-12-17T23:40:52.661098+00:00",
+  "created_at": "2026-12-17T23:40:55.792726+00:00",
   "tables": {
     "schema_meta": [
       {
@@ -4089,6 +4089,422 @@
         "value": 40.0,
         "source": "ESPN",
         "observed_at": "2026-12-17T23:40:46.600656+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "fouls",
+        "value": 10.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.300339+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "yellow_cards",
+        "value": 2.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.300612+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "red_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.300663+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "offsides",
+        "value": 3.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.300689+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "corners",
+        "value": 7.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.300712+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "saves",
+        "value": 3.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.300742+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "possession_pct",
+        "value": 59.1,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.300816+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots",
+        "value": 20.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.301485+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots_on_target",
+        "value": 8.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.301866+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shot_pct",
+        "value": 0.4,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.301919+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "penalty_kick_goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.301962+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "penalty_kick_shots",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.302001+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "passes_completed",
+        "value": 553.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.302393+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "pass_pct",
+        "value": 0.8,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.302440+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "accurate_crosses",
+        "value": 3.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.302482+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "total_crosses",
+        "value": 17.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.302527+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "cross_pct",
+        "value": 0.2,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.302570+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "total_long_balls",
+        "value": 58.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.303101+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "accurate_long_balls",
+        "value": 37.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.303469+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "longball_pct",
+        "value": 0.6,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.303552+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "blocked_shots",
+        "value": 5.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.303590+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "effectivetackles",
+        "value": 16.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.303657+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "tackle_pct",
+        "value": 0.5,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.303688+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "interceptions",
+        "value": 12.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.303721+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "effective_clearance",
+        "value": 29.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.303752+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "total_clearance",
+        "value": 29.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.303782+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "fouls",
+        "value": 11.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.303841+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "yellow_cards",
+        "value": 3.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.303892+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "red_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.303937+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "offsides",
+        "value": 2.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.303979+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "corners",
+        "value": 4.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.304029+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "saves",
+        "value": 5.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.304078+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "possession_pct",
+        "value": 40.9,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.304130+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots",
+        "value": 20.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.304182+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots_on_target",
+        "value": 6.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.304246+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shot_pct",
+        "value": 0.3,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.304356+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "penalty_kick_goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.304414+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "penalty_kick_shots",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.304462+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "passes_completed",
+        "value": 379.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.304581+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "pass_pct",
+        "value": 0.8,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.304639+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "accurate_crosses",
+        "value": 2.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.304690+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "total_crosses",
+        "value": 11.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.304742+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "cross_pct",
+        "value": 0.2,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.304797+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "total_long_balls",
+        "value": 47.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.304854+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "accurate_long_balls",
+        "value": 16.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.304913+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "longball_pct",
+        "value": 0.3,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.304970+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "blocked_shots",
+        "value": 7.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.305239+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "effectivetackles",
+        "value": 13.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.305492+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "tackle_pct",
+        "value": 0.7,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.305543+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "interceptions",
+        "value": 7.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.305596+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "effective_clearance",
+        "value": 39.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.305648+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "total_clearance",
+        "value": 39.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.305694+00:00"
       }
     ],
     "players": [
@@ -4279,16 +4695,16 @@
         "position": "G",
         "source": "ESPN",
         "provider_player_id": "282646",
-        "updated_at": "2026-12-17T23:40:46.614984+00:00"
+        "updated_at": "2026-12-17T23:40:55.328767+00:00"
       },
       {
         "id": "405715288901973748",
-        "team_id": "dbb6dd4bacc9ca434f",
+        "team_id": "8181209a55f1a2ab46",
         "name": "Marco Friedl",
-        "position": null,
+        "position": "CD-L",
         "source": "ESPN",
         "provider_player_id": "232477",
-        "updated_at": "2026-12-17T23:40:46.617556+00:00"
+        "updated_at": "2026-12-17T23:40:55.328916+00:00"
       },
       {
         "id": "530328071731774659",
@@ -4297,7 +4713,7 @@
         "position": "CD-R",
         "source": "ESPN",
         "provider_player_id": "275844",
-        "updated_at": "2026-12-17T23:40:46.615039+00:00"
+        "updated_at": "2026-12-17T23:40:55.328973+00:00"
       },
       {
         "id": "547080796069200882",
@@ -4306,7 +4722,7 @@
         "position": "LB",
         "source": "ESPN",
         "provider_player_id": "282388",
-        "updated_at": "2026-12-17T23:40:46.615065+00:00"
+        "updated_at": "2026-12-17T23:40:55.329019+00:00"
       },
       {
         "id": "476393248725233052",
@@ -4315,16 +4731,16 @@
         "position": null,
         "source": "ESPN",
         "provider_player_id": "234153",
-        "updated_at": "2026-12-17T23:40:46.615152+00:00"
+        "updated_at": "2026-12-17T23:40:55.329184+00:00"
       },
       {
         "id": "1070366088701038683",
         "team_id": "8181209a55f1a2ab46",
         "name": "Mick Schmetgens",
-        "position": "RB",
+        "position": null,
         "source": "ESPN",
         "provider_player_id": "399865",
-        "updated_at": "2026-12-17T23:40:46.615200+00:00"
+        "updated_at": "2026-12-17T23:40:55.330419+00:00"
       },
       {
         "id": "1103993009155717611",
@@ -4333,7 +4749,7 @@
         "position": "AM",
         "source": "ESPN",
         "provider_player_id": "371689",
-        "updated_at": "2026-12-17T23:40:46.615238+00:00"
+        "updated_at": "2026-12-17T23:40:55.329145+00:00"
       },
       {
         "id": "740112956433723869",
@@ -4342,7 +4758,7 @@
         "position": null,
         "source": "ESPN",
         "provider_player_id": "270389",
-        "updated_at": "2026-12-17T23:40:46.615272+00:00"
+        "updated_at": "2026-12-17T23:40:55.329264+00:00"
       },
       {
         "id": "317843527108293133",
@@ -4351,16 +4767,16 @@
         "position": "LM",
         "source": "ESPN",
         "provider_player_id": "297292",
-        "updated_at": "2026-12-17T23:40:46.615343+00:00"
+        "updated_at": "2026-12-17T23:40:55.329226+00:00"
       },
       {
         "id": "61865419813116377",
         "team_id": "8181209a55f1a2ab46",
         "name": "Dariusz Stalmach",
-        "position": null,
+        "position": "SUB",
         "source": "ESPN",
         "provider_player_id": "399747",
-        "updated_at": "2026-12-17T23:40:46.615396+00:00"
+        "updated_at": "2026-12-17T23:40:55.330600+00:00"
       },
       {
         "id": "574766800619760988",
@@ -4369,7 +4785,7 @@
         "position": "RM",
         "source": "ESPN",
         "provider_player_id": "261363",
-        "updated_at": "2026-12-17T23:40:46.615434+00:00"
+        "updated_at": "2026-12-17T23:40:55.329744+00:00"
       },
       {
         "id": "434525569136469185",
@@ -4378,16 +4794,16 @@
         "position": "F",
         "source": "ESPN",
         "provider_player_id": "170257",
-        "updated_at": "2026-12-17T23:40:46.615775+00:00"
+        "updated_at": "2026-12-17T23:40:55.329818+00:00"
       },
       {
         "id": "417380856517594948",
         "team_id": "8181209a55f1a2ab46",
         "name": "Mitchell Weiser",
-        "position": "AM-L",
+        "position": null,
         "source": "ESPN",
         "provider_player_id": "159139",
-        "updated_at": "2026-12-17T23:40:46.616517+00:00"
+        "updated_at": "2026-12-17T23:40:55.329057+00:00"
       },
       {
         "id": "726221054932618124",
@@ -4405,16 +4821,16 @@
         "position": "AM-R",
         "source": "ESPN",
         "provider_player_id": "312112",
-        "updated_at": "2026-12-17T23:40:46.616880+00:00"
+        "updated_at": "2026-12-17T23:40:55.330540+00:00"
       },
       {
         "id": "953112562046577052",
         "team_id": "8181209a55f1a2ab46",
         "name": "Paul Bright Max Erevbenagie",
-        "position": null,
+        "position": "AM-L",
         "source": "ESPN",
         "provider_player_id": "3106924",
-        "updated_at": "2026-12-17T23:40:46.617015+00:00"
+        "updated_at": "2026-12-17T23:40:55.329881+00:00"
       },
       {
         "id": "1077862014397476124",
@@ -4423,7 +4839,7 @@
         "position": "SUB",
         "source": "ESPN",
         "provider_player_id": "195082",
-        "updated_at": "2026-12-17T23:40:46.617197+00:00"
+        "updated_at": "2026-12-17T23:40:55.331528+00:00"
       },
       {
         "id": "868858651117990116",
@@ -4441,7 +4857,214 @@
         "position": "SUB",
         "source": "ESPN",
         "provider_player_id": "305821",
-        "updated_at": "2026-12-17T23:40:46.617419+00:00"
+        "updated_at": "2026-12-17T23:40:55.331451+00:00"
+      },
+      {
+        "id": "481709279383948949",
+        "team_id": "8181209a55f1a2ab46",
+        "name": "Arthur",
+        "position": "RB",
+        "source": "ESPN",
+        "provider_player_id": "334374",
+        "updated_at": "2026-12-17T23:40:55.329103+00:00"
+      },
+      {
+        "id": "852662795961622380",
+        "team_id": "8181209a55f1a2ab46",
+        "name": "Niklas Stark",
+        "position": "SUB",
+        "source": "ESPN",
+        "provider_player_id": "186026",
+        "updated_at": "2026-12-17T23:40:55.330868+00:00"
+      },
+      {
+        "id": "945848587635135231",
+        "team_id": "8181209a55f1a2ab46",
+        "name": "Darwin Kaan Soylu",
+        "position": "SUB",
+        "source": "ESPN",
+        "provider_player_id": "3100710",
+        "updated_at": "2026-12-17T23:40:55.331275+00:00"
+      },
+      {
+        "id": "562856511053205902",
+        "team_id": "dba1ba25341bde4013",
+        "name": "Daniel Batz",
+        "position": "G",
+        "source": "ESPN",
+        "provider_player_id": "149297",
+        "updated_at": "2026-12-17T23:40:55.331721+00:00"
+      },
+      {
+        "id": "33540715686397560",
+        "team_id": "dba1ba25341bde4013",
+        "name": "Philipp Sander",
+        "position": "CD",
+        "source": "ESPN",
+        "provider_player_id": "275805",
+        "updated_at": "2026-12-17T23:40:55.331878+00:00"
+      },
+      {
+        "id": "656841431911772940",
+        "team_id": "dba1ba25341bde4013",
+        "name": "Fabio Chiarodia",
+        "position": "CD-L",
+        "source": "ESPN",
+        "provider_player_id": "323061",
+        "updated_at": "2026-12-17T23:40:55.332039+00:00"
+      },
+      {
+        "id": "761792768051336342",
+        "team_id": "dba1ba25341bde4013",
+        "name": "Kevin Diks",
+        "position": "CD-R",
+        "source": "ESPN",
+        "provider_player_id": "206863",
+        "updated_at": "2026-12-17T23:40:55.332110+00:00"
+      },
+      {
+        "id": "41317556193947884",
+        "team_id": "dba1ba25341bde4013",
+        "name": "Florian Neuhaus",
+        "position": "CM-L",
+        "source": "ESPN",
+        "provider_player_id": "238527",
+        "updated_at": "2026-12-17T23:40:55.332167+00:00"
+      },
+      {
+        "id": "551772373617537249",
+        "team_id": "dba1ba25341bde4013",
+        "name": "Mathieu Nguefack",
+        "position": null,
+        "source": "ESPN",
+        "provider_player_id": "403898",
+        "updated_at": "2026-12-17T23:40:55.332233+00:00"
+      },
+      {
+        "id": "420858672028324526",
+        "team_id": "dba1ba25341bde4013",
+        "name": "Zento Uno",
+        "position": "CM-R",
+        "source": "ESPN",
+        "provider_player_id": "341707",
+        "updated_at": "2026-12-17T23:40:55.332339+00:00"
+      },
+      {
+        "id": "203123307502676940",
+        "team_id": "dba1ba25341bde4013",
+        "name": "Kou Itakura",
+        "position": null,
+        "source": "ESPN",
+        "provider_player_id": "238033",
+        "updated_at": "2026-12-17T23:40:55.332406+00:00"
+      },
+      {
+        "id": "716462957147496977",
+        "team_id": "dba1ba25341bde4013",
+        "name": "Jens Castrop",
+        "position": "LM",
+        "source": "ESPN",
+        "provider_player_id": "304793",
+        "updated_at": "2026-12-17T23:40:55.332473+00:00"
+      },
+      {
+        "id": "654953044466698983",
+        "team_id": "dba1ba25341bde4013",
+        "name": "David Herold",
+        "position": null,
+        "source": "ESPN",
+        "provider_player_id": "345873",
+        "updated_at": "2026-12-17T23:40:55.332539+00:00"
+      },
+      {
+        "id": "792870362339449934",
+        "team_id": "dba1ba25341bde4013",
+        "name": "Joe Scally",
+        "position": "RM",
+        "source": "ESPN",
+        "provider_player_id": "272135",
+        "updated_at": "2026-12-17T23:40:55.332602+00:00"
+      },
+      {
+        "id": "202230684196555713",
+        "team_id": "dba1ba25341bde4013",
+        "name": "Shuto Machino",
+        "position": "F",
+        "source": "ESPN",
+        "provider_player_id": "271352",
+        "updated_at": "2026-12-17T23:40:55.332656+00:00"
+      },
+      {
+        "id": "1013233180401144628",
+        "team_id": "dba1ba25341bde4013",
+        "name": "Tim Kleindienst",
+        "position": null,
+        "source": "ESPN",
+        "provider_player_id": "185906",
+        "updated_at": "2026-12-17T23:40:55.332710+00:00"
+      },
+      {
+        "id": "187407685128735706",
+        "team_id": "dba1ba25341bde4013",
+        "name": "Wael Mohya",
+        "position": "CF-L",
+        "source": "ESPN",
+        "provider_player_id": "408539",
+        "updated_at": "2026-12-17T23:40:55.332768+00:00"
+      },
+      {
+        "id": "617805503348750552",
+        "team_id": "dba1ba25341bde4013",
+        "name": "Franck Honorat",
+        "position": "CF-R",
+        "source": "ESPN",
+        "provider_player_id": "196029",
+        "updated_at": "2026-12-17T23:40:55.332826+00:00"
+      },
+      {
+        "id": "1126250333278259246",
+        "team_id": "dba1ba25341bde4013",
+        "name": "Fritz Fleck",
+        "position": null,
+        "source": "ESPN",
+        "provider_player_id": "415726",
+        "updated_at": "2026-12-17T23:40:55.332886+00:00"
+      },
+      {
+        "id": "1032528354091343300",
+        "team_id": "dba1ba25341bde4013",
+        "name": "Nicolas Kühn",
+        "position": "SUB",
+        "source": "ESPN",
+        "provider_player_id": "260262",
+        "updated_at": "2026-12-17T23:40:55.332948+00:00"
+      },
+      {
+        "id": "333951484985073628",
+        "team_id": "dba1ba25341bde4013",
+        "name": "Moritz Nicolas",
+        "position": "SUB",
+        "source": "ESPN",
+        "provider_player_id": "238536",
+        "updated_at": "2026-12-17T23:40:55.333011+00:00"
+      },
+      {
+        "id": "617289165018256923",
+        "team_id": "dba1ba25341bde4013",
+        "name": "Kevin Stöger",
+        "position": "SUB",
+        "source": "ESPN",
+        "provider_player_id": "175006",
+        "updated_at": "2026-12-17T23:40:55.333069+00:00"
+      },
+      {
+        "id": "652633401463501401",
+        "team_id": "dba1ba25341bde4013",
+        "name": "Isac Lidberg",
+        "position": "SUB",
+        "source": "ESPN",
+        "provider_player_id": "221690",
+        "updated_at": "2026-12-17T23:40:55.333128+00:00"
       }
     ],
     "player_stats": [
@@ -9358,6 +9981,5046 @@
         "value": 1.0,
         "source": "ESPN",
         "observed_at": "2026-12-17T23:40:46.659104+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "787387965063392077",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "appearances",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.361121+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "787387965063392077",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "fouls",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.361634+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "787387965063392077",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "was_fouled",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.361723+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "787387965063392077",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "own_goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.361781+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "787387965063392077",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "red_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.361831+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "787387965063392077",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "sub_ins",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.361876+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "787387965063392077",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "yellow_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.361976+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "787387965063392077",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "goals_conceded",
+        "value": 3.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.362040+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "787387965063392077",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "saves",
+        "value": 3.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.362091+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "787387965063392077",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots_faced",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.362139+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "787387965063392077",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "assists",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.362186+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "787387965063392077",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots_on_target",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.362270+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "787387965063392077",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.362386+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "787387965063392077",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.362449+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "405715288901973748",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "appearances",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.362499+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "405715288901973748",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "fouls",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.362559+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "405715288901973748",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "was_fouled",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.362607+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "405715288901973748",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "own_goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.362650+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "405715288901973748",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "red_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.362704+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "405715288901973748",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "sub_ins",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.362761+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "405715288901973748",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "yellow_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.362823+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "405715288901973748",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "goals_conceded",
+        "value": 3.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.362891+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "405715288901973748",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots_faced",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.362949+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "405715288901973748",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "assists",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.363008+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "405715288901973748",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "offsides",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.363062+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "405715288901973748",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots_on_target",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.363117+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "405715288901973748",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.363163+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "405715288901973748",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.363209+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "530328071731774659",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "appearances",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.363259+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "530328071731774659",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "fouls",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.363314+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "530328071731774659",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "was_fouled",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.363358+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "530328071731774659",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "own_goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.363401+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "530328071731774659",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "red_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.363441+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "530328071731774659",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "sub_ins",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.363479+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "530328071731774659",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "yellow_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.363522+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "530328071731774659",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "goals_conceded",
+        "value": 3.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.363565+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "530328071731774659",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots_faced",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.363608+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "530328071731774659",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "assists",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.363653+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "530328071731774659",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "offsides",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.363696+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "530328071731774659",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots_on_target",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.363741+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "530328071731774659",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.363792+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "530328071731774659",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.363829+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "547080796069200882",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "appearances",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.363866+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "547080796069200882",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "fouls",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.363910+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "547080796069200882",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "was_fouled",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.363953+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "547080796069200882",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "own_goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.363998+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "547080796069200882",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "red_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.364040+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "547080796069200882",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "sub_ins",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.364074+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "547080796069200882",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "yellow_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.364107+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "547080796069200882",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "goals_conceded",
+        "value": 2.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.364145+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "547080796069200882",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots_faced",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.364187+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "547080796069200882",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "assists",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.364256+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "547080796069200882",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "offsides",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.364334+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "547080796069200882",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots_on_target",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.364402+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "547080796069200882",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.364451+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "547080796069200882",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots",
+        "value": 3.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.364486+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "481709279383948949",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "appearances",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.364526+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "481709279383948949",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "fouls",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.364570+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "481709279383948949",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "was_fouled",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.364615+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "481709279383948949",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "own_goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.364662+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "481709279383948949",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "red_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.364708+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "481709279383948949",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "sub_ins",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.364766+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "481709279383948949",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "yellow_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.364816+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "481709279383948949",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "goals_conceded",
+        "value": 3.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.364863+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "481709279383948949",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots_faced",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.364918+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "481709279383948949",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "assists",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.364970+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "481709279383948949",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "offsides",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.365033+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "481709279383948949",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots_on_target",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.365085+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "481709279383948949",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.365127+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "481709279383948949",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.365171+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1103993009155717611",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "appearances",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.365224+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1103993009155717611",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "fouls",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.365268+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1103993009155717611",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "was_fouled",
+        "value": 2.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.365337+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1103993009155717611",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "own_goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.365382+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1103993009155717611",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "red_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.365420+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1103993009155717611",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "sub_ins",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.365457+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1103993009155717611",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "yellow_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.365493+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1103993009155717611",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "goals_conceded",
+        "value": 3.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.365529+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1103993009155717611",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots_faced",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.365568+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1103993009155717611",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "assists",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.365613+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1103993009155717611",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "offsides",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.365667+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1103993009155717611",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots_on_target",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.365714+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1103993009155717611",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.365764+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1103993009155717611",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.365829+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "317843527108293133",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "appearances",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.365891+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "317843527108293133",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "fouls",
+        "value": 2.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.365934+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "317843527108293133",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "was_fouled",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.365979+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "317843527108293133",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "own_goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.366023+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "317843527108293133",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "red_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.366069+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "317843527108293133",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "sub_ins",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.366114+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "317843527108293133",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "yellow_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.366156+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "317843527108293133",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "goals_conceded",
+        "value": 3.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.366196+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "317843527108293133",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots_faced",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.366259+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "317843527108293133",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "assists",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.366328+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "317843527108293133",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "offsides",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.366386+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "317843527108293133",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots_on_target",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.366433+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "317843527108293133",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.366488+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "317843527108293133",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.366536+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "574766800619760988",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "appearances",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.366591+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "574766800619760988",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "fouls",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.366654+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "574766800619760988",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "was_fouled",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.366701+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "574766800619760988",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "own_goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.366922+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "574766800619760988",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "red_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.366983+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "574766800619760988",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "sub_ins",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.367033+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "574766800619760988",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "yellow_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.367081+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "574766800619760988",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "goals_conceded",
+        "value": 3.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.367129+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "574766800619760988",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots_faced",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.367179+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "574766800619760988",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "assists",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.367263+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "574766800619760988",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "offsides",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.367417+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "574766800619760988",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots_on_target",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.367475+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "574766800619760988",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.367520+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "574766800619760988",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots",
+        "value": 2.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.367559+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "434525569136469185",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "appearances",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.367598+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "434525569136469185",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "fouls",
+        "value": 2.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.367644+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "434525569136469185",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "was_fouled",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.367683+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "434525569136469185",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "own_goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.367722+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "434525569136469185",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "red_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.367763+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "434525569136469185",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "sub_ins",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.367808+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "434525569136469185",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "yellow_cards",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.367846+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "434525569136469185",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "goals_conceded",
+        "value": 3.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.367908+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "434525569136469185",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots_faced",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.367960+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "434525569136469185",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "assists",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.368007+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "434525569136469185",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "offsides",
+        "value": 2.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.368060+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "434525569136469185",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots_on_target",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.368119+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "434525569136469185",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "goals",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.368176+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "434525569136469185",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots",
+        "value": 5.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.368245+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "953112562046577052",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "appearances",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.368287+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "953112562046577052",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "fouls",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.368355+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "953112562046577052",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "was_fouled",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.368402+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "953112562046577052",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "own_goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.368458+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "953112562046577052",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "red_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.368508+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "953112562046577052",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "sub_ins",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.368558+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "953112562046577052",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "yellow_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.368607+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "953112562046577052",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "goals_conceded",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.368659+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "953112562046577052",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots_faced",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.368720+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "953112562046577052",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "assists",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.368782+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "953112562046577052",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "offsides",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.368827+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "953112562046577052",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots_on_target",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.368871+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "953112562046577052",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.368915+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "953112562046577052",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.368963+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "355616451911487421",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "appearances",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.369008+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "355616451911487421",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "fouls",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.369059+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "355616451911487421",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "was_fouled",
+        "value": 2.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.369117+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "355616451911487421",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "own_goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.369173+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "355616451911487421",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "red_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.369237+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "355616451911487421",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "sub_ins",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.369333+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "355616451911487421",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "yellow_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.369384+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "355616451911487421",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "goals_conceded",
+        "value": 3.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.369428+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "355616451911487421",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots_faced",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.369474+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "355616451911487421",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "assists",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.369530+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "355616451911487421",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "offsides",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.369585+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "355616451911487421",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots_on_target",
+        "value": 2.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.369636+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "355616451911487421",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "goals",
+        "value": 2.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.369684+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "355616451911487421",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots",
+        "value": 4.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.369746+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "740112956433723869",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "appearances",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.369796+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "740112956433723869",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "fouls",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.369858+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "740112956433723869",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "was_fouled",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.369909+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "740112956433723869",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "own_goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.369960+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "740112956433723869",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "red_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.370012+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "740112956433723869",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "sub_ins",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.370060+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "740112956433723869",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "yellow_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.370107+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "740112956433723869",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "goals_conceded",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.370151+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "740112956433723869",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots_faced",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.370192+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "740112956433723869",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "assists",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.370249+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "740112956433723869",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "offsides",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.370289+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "740112956433723869",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots_on_target",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.370354+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "740112956433723869",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.370400+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "740112956433723869",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.370446+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "476393248725233052",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "appearances",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.370494+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "476393248725233052",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "fouls",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.370545+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "476393248725233052",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "was_fouled",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.370590+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "476393248725233052",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "own_goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.370629+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "476393248725233052",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "red_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.370667+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "476393248725233052",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "sub_ins",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.370706+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "476393248725233052",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "yellow_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.370751+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "476393248725233052",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "goals_conceded",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.370791+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "476393248725233052",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots_faced",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.370828+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "476393248725233052",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "assists",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.370864+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "476393248725233052",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "offsides",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.370898+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "476393248725233052",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots_on_target",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.370935+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "476393248725233052",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.370978+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "476393248725233052",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.371014+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "61865419813116377",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "appearances",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.371050+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "61865419813116377",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "fouls",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.371086+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "61865419813116377",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "was_fouled",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.371129+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "61865419813116377",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "own_goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.371174+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "61865419813116377",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "red_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.371240+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "61865419813116377",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "sub_ins",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.371287+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "61865419813116377",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "yellow_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.371356+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "61865419813116377",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "goals_conceded",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.371399+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "61865419813116377",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots_faced",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.371443+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "61865419813116377",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "assists",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.371488+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "61865419813116377",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "offsides",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.371532+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "61865419813116377",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots_on_target",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.371592+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "61865419813116377",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.371636+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "61865419813116377",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.371678+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "417380856517594948",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "appearances",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.371726+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "417380856517594948",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "fouls",
+        "value": 3.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.371766+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "417380856517594948",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "was_fouled",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.371801+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "417380856517594948",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "own_goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.371851+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "417380856517594948",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "red_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.371890+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "417380856517594948",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "sub_ins",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.371927+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "417380856517594948",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "yellow_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.371962+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "417380856517594948",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "goals_conceded",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.372002+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "417380856517594948",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots_faced",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.372043+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "417380856517594948",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "assists",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.372089+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "417380856517594948",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "offsides",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.372143+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "417380856517594948",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots_on_target",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.372198+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "417380856517594948",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.372263+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "417380856517594948",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.372333+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "852662795961622380",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "appearances",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.372376+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "852662795961622380",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "fouls",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.372415+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "852662795961622380",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "was_fouled",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.372457+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "852662795961622380",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "own_goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.372498+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "852662795961622380",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "red_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.372537+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "852662795961622380",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "sub_ins",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.372573+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "852662795961622380",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "yellow_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.372609+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "852662795961622380",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "goals_conceded",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.372647+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "852662795961622380",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots_faced",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.372690+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "852662795961622380",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "assists",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.372736+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "852662795961622380",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "offsides",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.372781+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "852662795961622380",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots_on_target",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.372822+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "852662795961622380",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.372865+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "852662795961622380",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.372907+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "945848587635135231",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "appearances",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.372947+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "945848587635135231",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "fouls",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.372991+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "945848587635135231",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "was_fouled",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.373035+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "945848587635135231",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "own_goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.373076+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "945848587635135231",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "red_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.373121+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "945848587635135231",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "sub_ins",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.373162+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "945848587635135231",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "yellow_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.373203+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "945848587635135231",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "goals_conceded",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.373261+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "945848587635135231",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots_faced",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.373327+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "945848587635135231",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "assists",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.373377+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "945848587635135231",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "offsides",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.373421+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "945848587635135231",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots_on_target",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.373469+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "945848587635135231",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.373517+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "945848587635135231",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.373573+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1070366088701038683",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "appearances",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.373624+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1070366088701038683",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "fouls",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.373680+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1070366088701038683",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "was_fouled",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.373726+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1070366088701038683",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "own_goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.373773+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1070366088701038683",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "red_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.373814+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1070366088701038683",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "sub_ins",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.373857+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1070366088701038683",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "yellow_cards",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.373894+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1070366088701038683",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "goals_conceded",
+        "value": 2.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.373939+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1070366088701038683",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots_faced",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.373991+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1070366088701038683",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "assists",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.374030+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1070366088701038683",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "offsides",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.374078+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1070366088701038683",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots_on_target",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.374119+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1070366088701038683",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.374166+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1070366088701038683",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.374222+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "102107338405463209",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "appearances",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.374284+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "102107338405463209",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "fouls",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.374364+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "102107338405463209",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "was_fouled",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.374412+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "102107338405463209",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "own_goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.374469+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "102107338405463209",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "red_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.374522+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "102107338405463209",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "sub_ins",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.374568+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "102107338405463209",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "yellow_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.374616+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "102107338405463209",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "goals_conceded",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.374668+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "102107338405463209",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots_faced",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.374723+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "102107338405463209",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "assists",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.374768+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "102107338405463209",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "offsides",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.374825+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "102107338405463209",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots_on_target",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.374880+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "102107338405463209",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.374931+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "102107338405463209",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.374989+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1077862014397476124",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "appearances",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.375031+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1077862014397476124",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "fouls",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.375083+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1077862014397476124",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "was_fouled",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.375129+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1077862014397476124",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "own_goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.375182+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1077862014397476124",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "red_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.375254+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1077862014397476124",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "sub_ins",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.375356+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1077862014397476124",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "yellow_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.375405+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1077862014397476124",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "goals_conceded",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.375445+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1077862014397476124",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "saves",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.375497+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1077862014397476124",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots_faced",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.375548+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1077862014397476124",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "assists",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.375606+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1077862014397476124",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots_on_target",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.375654+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1077862014397476124",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.375711+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1077862014397476124",
+        "team_id": "8181209a55f1a2ab46",
+        "metric": "shots",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.375775+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "562856511053205902",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "appearances",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.375847+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "562856511053205902",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "fouls",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.375908+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "562856511053205902",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "was_fouled",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.375963+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "562856511053205902",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "own_goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.376028+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "562856511053205902",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "red_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.376091+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "562856511053205902",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "sub_ins",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.376161+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "562856511053205902",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "yellow_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.376246+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "562856511053205902",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "goals_conceded",
+        "value": 3.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.376341+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "562856511053205902",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "saves",
+        "value": 5.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.376425+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "562856511053205902",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots_faced",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.376483+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "562856511053205902",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "assists",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.376538+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "562856511053205902",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots_on_target",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.376594+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "562856511053205902",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.376658+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "562856511053205902",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.376728+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "33540715686397560",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "appearances",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.376803+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "33540715686397560",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "fouls",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.376877+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "33540715686397560",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "was_fouled",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.376939+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "33540715686397560",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "own_goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.377003+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "33540715686397560",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "red_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.377067+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "33540715686397560",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "sub_ins",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.377128+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "33540715686397560",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "yellow_cards",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.377202+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "33540715686397560",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "goals_conceded",
+        "value": 3.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.377279+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "33540715686397560",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots_faced",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.377373+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "33540715686397560",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "assists",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.377443+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "33540715686397560",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "offsides",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.377516+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "33540715686397560",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots_on_target",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.377587+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "33540715686397560",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.377654+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "33540715686397560",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots",
+        "value": 2.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.377719+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "656841431911772940",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "appearances",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.377784+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "656841431911772940",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "fouls",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.377848+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "656841431911772940",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "was_fouled",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.377911+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "656841431911772940",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "own_goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.377975+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "656841431911772940",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "red_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.378040+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "656841431911772940",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "sub_ins",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.378107+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "656841431911772940",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "yellow_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.378176+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "656841431911772940",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "goals_conceded",
+        "value": 3.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.378268+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "656841431911772940",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots_faced",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.378363+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "656841431911772940",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "assists",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.378435+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "656841431911772940",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "offsides",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.378507+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "656841431911772940",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots_on_target",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.378579+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "656841431911772940",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.378649+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "656841431911772940",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.378708+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "761792768051336342",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "appearances",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.378772+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "761792768051336342",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "fouls",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.378845+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "761792768051336342",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "was_fouled",
+        "value": 2.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.378906+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "761792768051336342",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "own_goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.378963+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "761792768051336342",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "red_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.379022+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "761792768051336342",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "sub_ins",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.379077+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "761792768051336342",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "yellow_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.379129+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "761792768051336342",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "goals_conceded",
+        "value": 3.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.379183+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "761792768051336342",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots_faced",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.379250+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "761792768051336342",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "assists",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.379337+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "761792768051336342",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "offsides",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.379403+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "761792768051336342",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots_on_target",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.379462+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "761792768051336342",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "goals",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.379517+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "761792768051336342",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.379574+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "41317556193947884",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "appearances",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.379641+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "41317556193947884",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "fouls",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.379708+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "41317556193947884",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "was_fouled",
+        "value": 2.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.379781+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "41317556193947884",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "own_goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.379854+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "41317556193947884",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "red_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.379921+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "41317556193947884",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "sub_ins",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.379985+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "41317556193947884",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "yellow_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.380045+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "41317556193947884",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "goals_conceded",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.380115+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "41317556193947884",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots_faced",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.380187+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "41317556193947884",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "assists",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.380269+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "41317556193947884",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "offsides",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.380356+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "41317556193947884",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots_on_target",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.380415+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "41317556193947884",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.380474+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "41317556193947884",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots",
+        "value": 2.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.380544+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "420858672028324526",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "appearances",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.380618+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "420858672028324526",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "fouls",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.380687+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "420858672028324526",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "was_fouled",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.380750+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "420858672028324526",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "own_goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.380820+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "420858672028324526",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "red_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.380893+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "420858672028324526",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "sub_ins",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.380968+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "420858672028324526",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "yellow_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.381030+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "420858672028324526",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "goals_conceded",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.381089+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "420858672028324526",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots_faced",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.381165+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "420858672028324526",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "assists",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.381243+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "420858672028324526",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "offsides",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.381331+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "420858672028324526",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots_on_target",
+        "value": 2.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.381392+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "420858672028324526",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.381451+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "420858672028324526",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots",
+        "value": 2.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.381520+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "716462957147496977",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "appearances",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.381606+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "716462957147496977",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "fouls",
+        "value": 3.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.381676+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "716462957147496977",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "was_fouled",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.381758+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "716462957147496977",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "own_goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.381840+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "716462957147496977",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "red_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.381923+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "716462957147496977",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "sub_ins",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.381986+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "716462957147496977",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "yellow_cards",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.382053+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "716462957147496977",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "goals_conceded",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.382124+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "716462957147496977",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots_faced",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.382200+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "716462957147496977",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "assists",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.382331+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "716462957147496977",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "offsides",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.382412+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "716462957147496977",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots_on_target",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.382487+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "716462957147496977",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.382551+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "716462957147496977",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots",
+        "value": 3.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.382622+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "792870362339449934",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "appearances",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.382694+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "792870362339449934",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "fouls",
+        "value": 2.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.382765+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "792870362339449934",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "was_fouled",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.382827+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "792870362339449934",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "own_goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.382918+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "792870362339449934",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "red_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.382989+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "792870362339449934",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "sub_ins",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.383056+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "792870362339449934",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "yellow_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.383129+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "792870362339449934",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "goals_conceded",
+        "value": 3.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.383195+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "792870362339449934",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots_faced",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.383281+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "792870362339449934",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "assists",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.383402+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "792870362339449934",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "offsides",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.383475+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "792870362339449934",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots_on_target",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.383550+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "792870362339449934",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.383624+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "792870362339449934",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.383690+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "202230684196555713",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "appearances",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.383750+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "202230684196555713",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "fouls",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.383817+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "202230684196555713",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "was_fouled",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.383892+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "202230684196555713",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "own_goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.383970+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "202230684196555713",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "red_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.384043+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "202230684196555713",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "sub_ins",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.384113+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "202230684196555713",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "yellow_cards",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.384181+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "202230684196555713",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "goals_conceded",
+        "value": 2.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.384279+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "202230684196555713",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots_faced",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.384387+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "202230684196555713",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "assists",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.384449+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "202230684196555713",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "offsides",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.384511+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "202230684196555713",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots_on_target",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.384574+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "202230684196555713",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.384642+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "202230684196555713",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.384700+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "187407685128735706",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "appearances",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.384768+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "187407685128735706",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "fouls",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.384854+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "187407685128735706",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "was_fouled",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.384928+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "187407685128735706",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "own_goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.384999+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "187407685128735706",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "red_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.385069+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "187407685128735706",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "sub_ins",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.385130+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "187407685128735706",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "yellow_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.385209+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "187407685128735706",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "goals_conceded",
+        "value": 3.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.385329+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "187407685128735706",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots_faced",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.385403+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "187407685128735706",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "assists",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.385514+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "187407685128735706",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "offsides",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.385595+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "187407685128735706",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots_on_target",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.385663+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "187407685128735706",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.385723+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "187407685128735706",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots",
+        "value": 3.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.385784+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "617805503348750552",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "appearances",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.385841+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "617805503348750552",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "fouls",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.385899+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "617805503348750552",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "was_fouled",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.385957+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "617805503348750552",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "own_goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.386028+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "617805503348750552",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "red_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.386088+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "617805503348750552",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "sub_ins",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.386148+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "617805503348750552",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "yellow_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.386223+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "617805503348750552",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "goals_conceded",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.386318+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "617805503348750552",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots_faced",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.386400+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "617805503348750552",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "assists",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.386473+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "617805503348750552",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "offsides",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.386533+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "617805503348750552",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots_on_target",
+        "value": 2.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.386595+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "617805503348750552",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "goals",
+        "value": 2.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.386652+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "617805503348750552",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots",
+        "value": 5.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.386715+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "551772373617537249",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "appearances",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.386776+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "551772373617537249",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "fouls",
+        "value": 2.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.386842+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "551772373617537249",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "was_fouled",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.386908+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "551772373617537249",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "own_goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.386984+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "551772373617537249",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "red_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.387049+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "551772373617537249",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "sub_ins",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.387109+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "551772373617537249",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "yellow_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.387167+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "551772373617537249",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "goals_conceded",
+        "value": 2.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.387246+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "551772373617537249",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots_faced",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.387341+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "551772373617537249",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "assists",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.387416+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "551772373617537249",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "offsides",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.387491+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "551772373617537249",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots_on_target",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.387558+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "551772373617537249",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.387631+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "551772373617537249",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.387693+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1032528354091343300",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "appearances",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.387758+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1032528354091343300",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "fouls",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.387821+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1032528354091343300",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "was_fouled",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.387880+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1032528354091343300",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "own_goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.387937+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1032528354091343300",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "red_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.387992+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1032528354091343300",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "sub_ins",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.388044+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1032528354091343300",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "yellow_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.388105+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1032528354091343300",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "goals_conceded",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.388159+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1032528354091343300",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots_faced",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.388228+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1032528354091343300",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "assists",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.388325+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1032528354091343300",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "offsides",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.388386+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1032528354091343300",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots_on_target",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.388450+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1032528354091343300",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.388523+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1032528354091343300",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.388590+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1013233180401144628",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "appearances",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.388664+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1013233180401144628",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "fouls",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.388732+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1013233180401144628",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "was_fouled",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.388810+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1013233180401144628",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "own_goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.388871+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1013233180401144628",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "red_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.388934+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1013233180401144628",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "sub_ins",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.389002+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1013233180401144628",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "yellow_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.389065+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1013233180401144628",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "goals_conceded",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.389128+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1013233180401144628",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots_faced",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.389195+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1013233180401144628",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "assists",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.389283+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1013233180401144628",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "offsides",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.389382+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1013233180401144628",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots_on_target",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.389454+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1013233180401144628",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.389513+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1013233180401144628",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.389572+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "333951484985073628",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "appearances",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.389637+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "333951484985073628",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "fouls",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.389701+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "333951484985073628",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "was_fouled",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.389770+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "333951484985073628",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "own_goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.389836+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "333951484985073628",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "red_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.389905+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "333951484985073628",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "sub_ins",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.389976+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "333951484985073628",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "yellow_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.390036+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "333951484985073628",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "goals_conceded",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.390121+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "333951484985073628",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "saves",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.390192+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "333951484985073628",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots_faced",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.390268+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "333951484985073628",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "assists",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.390362+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "333951484985073628",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots_on_target",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.390431+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "333951484985073628",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.390496+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "333951484985073628",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.390559+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "203123307502676940",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "appearances",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.390636+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "203123307502676940",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "fouls",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.390704+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "203123307502676940",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "was_fouled",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.390772+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "203123307502676940",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "own_goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.390836+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "203123307502676940",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "red_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.390901+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "203123307502676940",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "sub_ins",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.390967+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "203123307502676940",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "yellow_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.391032+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "203123307502676940",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "goals_conceded",
+        "value": 2.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.391095+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "203123307502676940",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots_faced",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.391168+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "203123307502676940",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "assists",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.391244+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "203123307502676940",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "offsides",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.391335+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "203123307502676940",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots_on_target",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.391418+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "203123307502676940",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.391482+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "203123307502676940",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.391548+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "617289165018256923",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "appearances",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.391619+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "617289165018256923",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "fouls",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.391679+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "617289165018256923",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "was_fouled",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.391746+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "617289165018256923",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "own_goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.391816+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "617289165018256923",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "red_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.391893+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "617289165018256923",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "sub_ins",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.391957+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "617289165018256923",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "yellow_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.392013+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "617289165018256923",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "goals_conceded",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.392067+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "617289165018256923",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots_faced",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.392123+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "617289165018256923",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "assists",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.392176+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "617289165018256923",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "offsides",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.392243+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "617289165018256923",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots_on_target",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.392324+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "617289165018256923",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.392397+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "617289165018256923",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.392468+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1126250333278259246",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "appearances",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.392548+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1126250333278259246",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "fouls",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.392609+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1126250333278259246",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "was_fouled",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.392681+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1126250333278259246",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "own_goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.392749+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1126250333278259246",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "red_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.392816+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1126250333278259246",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "sub_ins",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.392880+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1126250333278259246",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "yellow_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.392955+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1126250333278259246",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "goals_conceded",
+        "value": 2.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.393025+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1126250333278259246",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots_faced",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.393099+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1126250333278259246",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "assists",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.393170+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1126250333278259246",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "offsides",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.393241+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1126250333278259246",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots_on_target",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.393338+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1126250333278259246",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.393420+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "1126250333278259246",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.393485+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "652633401463501401",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "appearances",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.393559+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "652633401463501401",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "fouls",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.393624+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "652633401463501401",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "was_fouled",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.393689+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "652633401463501401",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "own_goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.393762+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "652633401463501401",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "red_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.393823+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "652633401463501401",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "sub_ins",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.393884+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "652633401463501401",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "yellow_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.393951+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "652633401463501401",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "goals_conceded",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.394030+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "652633401463501401",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots_faced",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.394113+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "652633401463501401",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "assists",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.394176+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "652633401463501401",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "offsides",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.394243+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "652633401463501401",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots_on_target",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.394338+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "652633401463501401",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.394406+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "652633401463501401",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.394475+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "654953044466698983",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "appearances",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.394532+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "654953044466698983",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "fouls",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.394589+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "654953044466698983",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "was_fouled",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.394652+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "654953044466698983",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "own_goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.394709+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "654953044466698983",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "red_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.394770+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "654953044466698983",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "sub_ins",
+        "value": 1.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.394840+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "654953044466698983",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "yellow_cards",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.394906+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "654953044466698983",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "goals_conceded",
+        "value": 2.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.394976+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "654953044466698983",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots_faced",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.395046+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "654953044466698983",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "assists",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.395118+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "654953044466698983",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "offsides",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.395187+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "654953044466698983",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots_on_target",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.395273+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "654953044466698983",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "goals",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.395366+00:00"
+      },
+      {
+        "match_id": "921c34dee4d8e8dbf28f",
+        "player_id": "654953044466698983",
+        "team_id": "dba1ba25341bde4013",
+        "metric": "shots",
+        "value": 0.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:40:55.395430+00:00"
       }
     ],
     "diagnostics": [
@@ -9477,6 +15140,33 @@
         "status": "ERROR",
         "message": "FotMob detalhes: HTTP 403: {'code': 'TURNSTILE_SILENT'}",
         "created_at": "2026-12-17T23:40:52.374256+00:00"
+      },
+      {
+        "id": 14,
+        "match_id": "921c34dee4d8e8dbf28f",
+        "source": "ESPN",
+        "stage": "diagnostico_jogadores",
+        "status": "OK",
+        "message": "ESPN: jogadores=40, estatísticas individuais reais=560, presença=0, amostra=[Karl Hein, Marco Friedl, Amos Pieper, Olivier Deman, Mitchell Weiser, Arthur, Chuki, Cedric Itten]",
+        "created_at": "2026-12-17T23:40:55.293737+00:00"
+      },
+      {
+        "id": 15,
+        "match_id": "921c34dee4d8e8dbf28f",
+        "source": "ESPN",
+        "stage": "historico",
+        "status": "OK",
+        "message": "ESPN: 56 estatísticas, 40 jogadores, 560 estatísticas individuais reais, 0 presenças",
+        "created_at": "2026-12-17T23:40:55.423772+00:00"
+      },
+      {
+        "id": 16,
+        "match_id": "921c34dee4d8e8dbf28f",
+        "source": "FotMob",
+        "stage": "diagnostico_jogadores",
+        "status": "ERROR",
+        "message": "FotMob detalhes: HTTP 403: {'code': 'TURNSTILE_SILENT'}",
+        "created_at": "2026-12-17T23:40:55.468732+00:00"
       }
     ],
     "api_usage": [
@@ -9491,8 +15181,8 @@
       {
         "provider": "ESPN",
         "day_utc": "2026-12-17",
-        "calls": 13,
-        "last_call": "2026-12-17T23:40:51.279928+00:00",
+        "calls": 15,
+        "last_call": "2026-12-17T23:40:54.460443+00:00",
         "remaining_day": null,
         "remaining_minute": null
       }
@@ -9577,6 +15267,16 @@
         "id": 16,
         "provider": "ESPN",
         "created_at": "2026-12-17T23:40:51.279928+00:00"
+      },
+      {
+        "id": 17,
+        "provider": "ESPN",
+        "created_at": "2026-12-17T23:40:54.220492+00:00"
+      },
+      {
+        "id": 18,
+        "provider": "ESPN",
+        "created_at": "2026-12-17T23:40:54.460443+00:00"
       }
     ],
     "ai_match_samples": [
@@ -9704,6 +15404,27 @@
         "target_result": "DRAW",
         "target_total_goals": 0.0,
         "target_btts": 0,
+        "is_training_ready": 1
+      },
+      {
+        "id": 7,
+        "match_id": "921c34dee4d8e8dbf28f",
+        "dataset_version": "1",
+        "created_at": "2026-12-17T23:40:55.534360+00:00",
+        "cutoff_time": "2026-11-27T19:30:00Z",
+        "sport": "Futebol",
+        "competition": "Bundesliga",
+        "season": "2026",
+        "home_team_id": "8181209a55f1a2ab46",
+        "home_team_name": "SV Werder Bremen",
+        "away_team_id": "dba1ba25341bde4013",
+        "away_team_name": "Borussia Mönchengladbach",
+        "feature_json": "{\"analysis_version\":\"1\",\"sample_home\":7,\"sample_away\":0,\"xg_home\":2.29,\"xg_away\":1.29,\"probabilities\":{\"home\":59.9,\"draw\":19.5,\"away\":20.6},\"coverage\":{\"goals\":{\"home\":0,\"away\":0},\"shots\":{\"home\":0,\"away\":0},\"shots_on_target\":{\"home\":0,\"away\":0},\"woodwork\":{\"home\":0,\"away\":0},\"effectivetackles\":{\"home\":0,\"away\":0},\"corners\":{\"home\":0,\"away\":0},\"fouls\":{\"home\":0,\"away\":0},\"saves\":{\"home\":0,\"away\":0},\"player_throws\":{\"home\":0,\"away\":0},\"yellow_cards\":{\"home\":0,\"away\":0},\"red_cards\":{\"home\":0,\"away\":0},\"offsides\":{\"home\":0,\"away\":0},\"goal_kicks\":{\"home\":0,\"away\":0},\"passes_completed\":{\"home\":0,\"away\":0}},\"home\":{\"sample\":7,\"goals_for\":2.29,\"goals_against\":1.29,\"shots\":null,\"shots_sample\":0,\"shots_on_target\":null,\"shots_on_target_sample\":0,\"woodwork\":null,\"woodwork_sample\":0,\"effectivetackles\":null,\"effectivetackles_sample\":0,\"corners\":null,\"corners_sample\":0,\"fouls\":null,\"fouls_sample\":0,\"saves\":null,\"saves_sample\":0,\"player_throws\":null,\"player_throws_sample\":0,\"yellow_cards\":null,\"yellow_cards_sample\":0,\"red_cards\":null,\"red_cards_sample\":0,\"offsides\":null,\"offsides_sample\":0,\"goal_kicks\":null,\"goal_kicks_sample\":0,\"passes_completed\":null,\"passes_completed_sample\":0,\"xg\":null,\"xg_sample\":0},\"away\":{\"sample\":0,\"goals_for\":null,\"goals_against\":null,\"shots\":null,\"shots_sample\":0,\"shots_on_target\":null,\"shots_on_target_sample\":0,\"woodwork\":null,\"woodwork_sample\":0,\"effectivetackles\":null,\"effectivetackles_sample\":0,\"corners\":null,\"corners_sample\":0,\"fouls\":null,\"fouls_sample\":0,\"saves\":null,\"saves_sample\":0,\"player_throws\":null,\"player_throws_sample\":0,\"yellow_cards\":null,\"yellow_cards_sample\":0,\"red_cards\":null,\"red_cards_sample\":0,\"offsides\":null,\"offsides_sample\":0,\"goal_kicks\":null,\"goal_kicks_sample\":0,\"passes_completed\":null,\"passes_completed_sample\":0,\"xg\":null,\"xg_sample\":0},\"markets\":{\"gols\":{\"expected\":3.58,\"total_expected\":3.58,\"line\":3.5,\"lines\":{\"3.5\":48.1},\"under_lines\":{\"3.5\":51.9},\"over\":{\"3.5\":48.1},\"under\":{\"3.5\":51.9},\"over_probability\":48.1,\"under_probability\":51.9,\"exact_total\":{\"0\":2.8,\"1\":10.0,\"2\":17.9,\"3\":21.3,\"4+\":48.1},\"ambas_marcam\":65.1},\"finalizacoes\":null,\"finalizacoes_no_alvo\":null,\"finalizacoes_na_trave\":null,\"desarmes_efetivos\":null,\"escanteios\":null,\"faltas\":null,\"defesas\":null,\"laterais\":null,\"cartoes_amarelos\":null,\"cartoes_vermelhos\":null,\"impedimentos\":null,\"tiros_de_meta\":null,\"passes_certos\":null},\"projections\":{\"goals\":{\"home\":2.29,\"away\":1.29,\"total\":3.58,\"sample_home\":7,\"sample_away\":0},\"shots\":{\"home\":null,\"away\":null,\"total\":null,\"sample_home\":0,\"sample_away\":0},\"shots_on_target\":{\"home\":null,\"away\":null,\"total\":null,\"sample_home\":0,\"sample_away\":0},\"woodwork\":{\"home\":null,\"away\":null,\"total\":null,\"sample_home\":0,\"sample_away\":0},\"effectivetackles\":{\"home\":null,\"away\":null,\"total\":null,\"sample_home\":0,\"sample_away\":0},\"corners\":{\"home\":null,\"away\":null,\"total\":null,\"sample_home\":0,\"sample_away\":0},\"fouls\":{\"home\":null,\"away\":null,\"total\":null,\"sample_home\":0,\"sample_away\":0},\"saves\":{\"home\":null,\"away\":null,\"total\":null,\"sample_home\":0,\"sample_away\":0},\"player_throws\":{\"home\":null,\"away\":null,\"total\":null,\"sample_home\":0,\"sample_away\":0},\"yellow_cards\":{\"home\":null,\"away\":null,\"total\":null,\"sample_home\":0,\"sample_away\":0},\"red_cards\":{\"home\":null,\"away\":null,\"total\":null,\"sample_home\":0,\"sample_away\":0},\"offsides\":{\"home\":null,\"away\":null,\"total\":null,\"sample_home\":0,\"sample_away\":0},\"goal_kicks\":{\"home\":null,\"away\":null,\"total\":null,\"sample_home\":0,\"sample_away\":0},\"passes_completed\":{\"home\":null,\"away\":null,\"total\":null,\"sample_home\":0,\"sample_away\":0}}}",
+        "target_home_goals": 3.0,
+        "target_away_goals": 3.0,
+        "target_result": "DRAW",
+        "target_total_goals": 6.0,
+        "target_btts": 1,
         "is_training_ready": 1
       }
     ]
