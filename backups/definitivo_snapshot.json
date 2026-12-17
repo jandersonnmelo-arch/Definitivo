@@ -1,6 +1,6 @@
 {
   "format": "definitivo-db-snapshot-v5",
-  "created_at": "2026-12-17T23:45:29.560198+00:00",
+  "created_at": "2026-12-17T23:45:33.385494+00:00",
   "tables": {
     "schema_meta": [
       {
@@ -15607,6 +15607,70 @@
         "value": 42.0,
         "source": "ESPN",
         "observed_at": "2026-12-17T23:45:28.824453+00:00"
+      },
+      {
+        "match_id": "90823c854181848a259a",
+        "team_id": "fb5d9cd90e17b64f5f",
+        "metric": "goal_difference",
+        "value": -14.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:45:32.851061+00:00"
+      },
+      {
+        "match_id": "90823c854181848a259a",
+        "team_id": "fb5d9cd90e17b64f5f",
+        "metric": "total_goals",
+        "value": 14.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:45:32.851167+00:00"
+      },
+      {
+        "match_id": "90823c854181848a259a",
+        "team_id": "fb5d9cd90e17b64f5f",
+        "metric": "goal_assists",
+        "value": 9.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:45:32.851198+00:00"
+      },
+      {
+        "match_id": "90823c854181848a259a",
+        "team_id": "fb5d9cd90e17b64f5f",
+        "metric": "goals_conceded",
+        "value": 28.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:45:32.851217+00:00"
+      },
+      {
+        "match_id": "90823c854181848a259a",
+        "team_id": "a95f6b83f9390ff949",
+        "metric": "goal_difference",
+        "value": 19.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:45:32.851251+00:00"
+      },
+      {
+        "match_id": "90823c854181848a259a",
+        "team_id": "a95f6b83f9390ff949",
+        "metric": "total_goals",
+        "value": 43.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:45:32.851282+00:00"
+      },
+      {
+        "match_id": "90823c854181848a259a",
+        "team_id": "a95f6b83f9390ff949",
+        "metric": "goal_assists",
+        "value": 26.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:45:32.851355+00:00"
+      },
+      {
+        "match_id": "90823c854181848a259a",
+        "team_id": "a95f6b83f9390ff949",
+        "metric": "goals_conceded",
+        "value": 24.0,
+        "source": "ESPN",
+        "observed_at": "2026-12-17T23:45:32.851400+00:00"
       }
     ],
     "players": [
@@ -176371,6 +176435,33 @@
         "status": "ERROR",
         "message": "FotMob detalhes: HTTP 403: {'code': 'TURNSTILE_SILENT'}",
         "created_at": "2026-12-17T23:45:29.490480+00:00"
+      },
+      {
+        "id": 104,
+        "match_id": "90823c854181848a259a",
+        "source": "ESPN",
+        "stage": "diagnostico_jogadores",
+        "status": "INFO",
+        "message": "ESPN: jogadores=0, estatísticas individuais reais=0, presença=0, amostra=[nenhum nome retornado]",
+        "created_at": "2026-12-17T23:45:32.843941+00:00"
+      },
+      {
+        "id": 105,
+        "match_id": "90823c854181848a259a",
+        "source": "ESPN",
+        "stage": "partida",
+        "status": "OK",
+        "message": "ESPN: 8 estatísticas, 0 jogadores, 0 estatísticas individuais reais, 0 presenças",
+        "created_at": "2026-12-17T23:45:33.049867+00:00"
+      },
+      {
+        "id": 106,
+        "match_id": "90823c854181848a259a",
+        "source": "FotMob",
+        "stage": "diagnostico_jogadores",
+        "status": "ERROR",
+        "message": "FotMob detalhes: HTTP 403: {'code': 'TURNSTILE_SILENT'}",
+        "created_at": "2026-12-17T23:45:33.287553+00:00"
       }
     ],
     "api_usage": [
@@ -176385,8 +176476,8 @@
       {
         "provider": "ESPN",
         "day_utc": "2026-12-17",
-        "calls": 77,
-        "last_call": "2026-12-17T23:45:27.964163+00:00",
+        "calls": 78,
+        "last_call": "2026-12-17T23:45:32.390357+00:00",
         "remaining_day": null,
         "remaining_minute": null
       }
@@ -176801,6 +176892,11 @@
         "id": 82,
         "provider": "ESPN",
         "created_at": "2026-12-17T23:45:27.964163+00:00"
+      },
+      {
+        "id": 83,
+        "provider": "ESPN",
+        "created_at": "2026-12-17T23:45:32.390357+00:00"
       }
     ],
     "ai_match_samples": [
@@ -177664,6 +177760,27 @@
         "target_total_goals": 3.0,
         "target_btts": 1,
         "is_training_ready": 1
+      },
+      {
+        "id": 42,
+        "match_id": "90823c854181848a259a",
+        "dataset_version": "1",
+        "created_at": "2026-12-17T23:45:33.377580+00:00",
+        "cutoff_time": "2026-12-18T19:45:00Z",
+        "sport": "Futebol",
+        "competition": "Serie A",
+        "season": "2026",
+        "home_team_id": "fb5d9cd90e17b64f5f",
+        "home_team_name": "US Lecce",
+        "away_team_id": "a95f6b83f9390ff949",
+        "away_team_name": "FC Internazionale Milano",
+        "feature_json": "{\"analysis_version\":\"1\",\"sample_home\":10,\"sample_away\":10,\"xg_home\":1.25,\"xg_away\":2.2,\"probabilities\":{\"home\":21.0,\"draw\":20.1,\"away\":59.0},\"coverage\":{\"goals\":{\"home\":0,\"away\":0},\"shots\":{\"home\":10,\"away\":10},\"shots_on_target\":{\"home\":10,\"away\":10},\"woodwork\":{\"home\":0,\"away\":0},\"effectivetackles\":{\"home\":10,\"away\":10},\"corners\":{\"home\":10,\"away\":10},\"fouls\":{\"home\":10,\"away\":10},\"saves\":{\"home\":10,\"away\":10},\"player_throws\":{\"home\":0,\"away\":0},\"yellow_cards\":{\"home\":10,\"away\":10},\"red_cards\":{\"home\":10,\"away\":10},\"offsides\":{\"home\":10,\"away\":10},\"goal_kicks\":{\"home\":0,\"away\":0},\"passes_completed\":{\"home\":10,\"away\":10}},\"home\":{\"sample\":10,\"goals_for\":0.9,\"goals_against\":1.8,\"shots\":14.1,\"shots_sample\":10,\"shots_on_target\":5.0,\"shots_on_target_sample\":10,\"woodwork\":null,\"woodwork_sample\":0,\"effectivetackles\":18.2,\"effectivetackles_sample\":10,\"corners\":5.4,\"corners_sample\":10,\"fouls\":14.1,\"fouls_sample\":10,\"saves\":2.2,\"saves_sample\":10,\"player_throws\":null,\"player_throws_sample\":0,\"yellow_cards\":2.0,\"yellow_cards_sample\":10,\"red_cards\":0.1,\"red_cards_sample\":10,\"offsides\":1.6,\"offsides_sample\":10,\"goal_kicks\":null,\"goal_kicks_sample\":0,\"passes_completed\":336.0,\"passes_completed_sample\":10,\"xg\":null,\"xg_sample\":0},\"away\":{\"sample\":10,\"goals_for\":2.6,\"goals_against\":1.6,\"shots\":17.6,\"shots_sample\":10,\"shots_on_target\":5.7,\"shots_on_target_sample\":10,\"woodwork\":null,\"woodwork_sample\":0,\"effectivetackles\":14.0,\"effectivetackles_sample\":10,\"corners\":6.8,\"corners_sample\":10,\"fouls\":10.4,\"fouls_sample\":10,\"saves\":2.8,\"saves_sample\":10,\"player_throws\":null,\"player_throws_sample\":0,\"yellow_cards\":1.6,\"yellow_cards_sample\":10,\"red_cards\":0.0,\"red_cards_sample\":10,\"offsides\":2.6,\"offsides_sample\":10,\"goal_kicks\":null,\"goal_kicks_sample\":0,\"passes_completed\":578.3,\"passes_completed_sample\":10,\"xg\":null,\"xg_sample\":0},\"markets\":{\"gols\":{\"expected\":3.45,\"total_expected\":3.45,\"line\":3.5,\"lines\":{\"3.5\":45.3},\"under_lines\":{\"3.5\":54.7},\"over\":{\"3.5\":45.3},\"under\":{\"3.5\":54.7},\"over_probability\":45.3,\"under_probability\":54.7,\"exact_total\":{\"0\":3.2,\"1\":11.0,\"2\":18.9,\"3\":21.7,\"4+\":45.3},\"ambas_marcam\":63.4},\"finalizacoes\":{\"home\":14.1,\"away\":17.6,\"total_expected\":31.7,\"line\":31.5,\"over\":50.2,\"under\":49.8,\"over_probability\":50.2,\"under_probability\":49.8,\"lines\":{\"31.5\":50.2},\"under_lines\":{\"31.5\":49.8}},\"finalizacoes_no_alvo\":{\"home\":5.0,\"away\":5.7,\"total_expected\":10.7,\"line\":11.5,\"over\":38.5,\"under\":61.5,\"over_probability\":38.5,\"under_probability\":61.5,\"lines\":{\"11.5\":38.5},\"under_lines\":{\"11.5\":61.5}},\"finalizacoes_na_trave\":null,\"desarmes_efetivos\":{\"home\":18.2,\"away\":14.0,\"total_expected\":32.2,\"line\":34.5,\"over\":33.4,\"under\":66.6,\"over_probability\":33.4,\"under_probability\":66.6,\"lines\":{\"34.5\":33.4},\"under_lines\":{\"34.5\":66.6}},\"escanteios\":{\"home\":5.4,\"away\":6.8,\"total_expected\":12.2,\"line\":11.5,\"over\":56.1,\"under\":43.9,\"over_probability\":56.1,\"under_probability\":43.9,\"lines\":{\"11.5\":56.1},\"under_lines\":{\"11.5\":43.9}},\"faltas\":{\"home\":14.1,\"away\":10.4,\"total_expected\":24.5,\"line\":25.5,\"over\":40.7,\"under\":59.3,\"over_probability\":40.7,\"under_probability\":59.3,\"lines\":{\"25.5\":40.7},\"under_lines\":{\"25.5\":59.3}},\"defesas\":{\"home\":2.2,\"away\":2.8,\"total_expected\":5.0,\"line\":4.5,\"over\":56.0,\"under\":44.0,\"over_probability\":56.0,\"under_probability\":44.0,\"lines\":{\"4.5\":56.0},\"under_lines\":{\"4.5\":44.0}},\"laterais\":null,\"cartoes_amarelos\":{\"home\":2.0,\"away\":1.6,\"total_expected\":3.6,\"line\":3.5,\"over\":48.5,\"under\":51.5,\"over_probability\":48.5,\"under_probability\":51.5,\"lines\":{\"3.5\":48.5},\"under_lines\":{\"3.5\":51.5}},\"cartoes_vermelhos\":{\"home\":0.1,\"away\":0.0,\"total_expected\":0.1,\"line\":0.5,\"over\":9.5,\"under\":90.5,\"over_probability\":9.5,\"under_probability\":90.5,\"lines\":{\"0.5\":9.5},\"under_lines\":{\"0.5\":90.5}},\"impedimentos\":{\"home\":1.6,\"away\":2.6,\"total_expected\":4.2,\"line\":4.5,\"over\":41.0,\"under\":59.0,\"over_probability\":41.0,\"under_probability\":59.0,\"lines\":{\"4.5\":41.0},\"under_lines\":{\"4.5\":59.0}},\"tiros_de_meta\":null,\"passes_certos\":{\"home\":336.0,\"away\":578.3,\"total_expected\":914.3,\"line\":900.5,\"over\":67.4,\"under\":32.6,\"over_probability\":67.4,\"under_probability\":32.6,\"lines\":{\"900.5\":67.4},\"under_lines\":{\"900.5\":32.6}}},\"projections\":{\"goals\":{\"home\":1.25,\"away\":2.2,\"total\":3.45,\"sample_home\":10,\"sample_away\":10},\"shots\":{\"home\":14.1,\"away\":17.6,\"total\":31.7,\"sample_home\":10,\"sample_away\":10},\"shots_on_target\":{\"home\":5.0,\"away\":5.7,\"total\":10.7,\"sample_home\":10,\"sample_away\":10},\"woodwork\":{\"home\":null,\"away\":null,\"total\":null,\"sample_home\":0,\"sample_away\":0},\"effectivetackles\":{\"home\":18.2,\"away\":14.0,\"total\":32.2,\"sample_home\":10,\"sample_away\":10},\"corners\":{\"home\":5.4,\"away\":6.8,\"total\":12.2,\"sample_home\":10,\"sample_away\":10},\"fouls\":{\"home\":14.1,\"away\":10.4,\"total\":24.5,\"sample_home\":10,\"sample_away\":10},\"saves\":{\"home\":2.2,\"away\":2.8,\"total\":5.0,\"sample_home\":10,\"sample_away\":10},\"player_throws\":{\"home\":null,\"away\":null,\"total\":null,\"sample_home\":0,\"sample_away\":0},\"yellow_cards\":{\"home\":2.0,\"away\":1.6,\"total\":3.6,\"sample_home\":10,\"sample_away\":10},\"red_cards\":{\"home\":0.1,\"away\":0.0,\"total\":0.1,\"sample_home\":10,\"sample_away\":10},\"offsides\":{\"home\":1.6,\"away\":2.6,\"total\":4.2,\"sample_home\":10,\"sample_away\":10},\"goal_kicks\":{\"home\":null,\"away\":null,\"total\":null,\"sample_home\":0,\"sample_away\":0},\"passes_completed\":{\"home\":336.0,\"away\":578.3,\"total\":914.3,\"sample_home\":10,\"sample_away\":10}}}",
+        "target_home_goals": null,
+        "target_away_goals": null,
+        "target_result": null,
+        "target_total_goals": null,
+        "target_btts": null,
+        "is_training_ready": 0
       }
     ],
     "ai_player_samples": [],
