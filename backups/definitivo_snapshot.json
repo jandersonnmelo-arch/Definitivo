@@ -1,6 +1,6 @@
 {
   "format": "definitivo-db-snapshot-v5",
-  "created_at": "2026-12-17T23:41:34.883775+00:00",
+  "created_at": "2026-12-17T23:41:37.382350+00:00",
   "tables": {
     "schema_meta": [
       {
@@ -43555,6 +43555,15 @@
         "status": "ERROR",
         "message": "FotMob detalhes: HTTP 403: {'code': 'TURNSTILE_SILENT'}",
         "created_at": "2026-12-17T23:41:34.820850+00:00"
+      },
+      {
+        "id": 40,
+        "match_id": "50498ebd42df54d671fb",
+        "source": "FotMob",
+        "stage": "diagnostico_jogadores",
+        "status": "ERROR",
+        "message": "FotMob detalhes: HTTP 403: {'code': 'TURNSTILE_SILENT'}",
+        "created_at": "2026-12-17T23:41:37.307042+00:00"
       }
     ],
     "api_usage": [
@@ -43569,8 +43578,8 @@
       {
         "provider": "ESPN",
         "day_utc": "2026-12-17",
-        "calls": 46,
-        "last_call": "2026-12-17T23:41:33.606976+00:00",
+        "calls": 49,
+        "last_call": "2026-12-17T23:41:37.248171+00:00",
         "remaining_day": null,
         "remaining_minute": null
       }
@@ -43820,6 +43829,21 @@
         "id": 49,
         "provider": "ESPN",
         "created_at": "2026-12-17T23:41:33.606976+00:00"
+      },
+      {
+        "id": 50,
+        "provider": "ESPN",
+        "created_at": "2026-12-17T23:41:36.841271+00:00"
+      },
+      {
+        "id": 51,
+        "provider": "ESPN",
+        "created_at": "2026-12-17T23:41:37.005471+00:00"
+      },
+      {
+        "id": 52,
+        "provider": "ESPN",
+        "created_at": "2026-12-17T23:41:37.248171+00:00"
       }
     ],
     "ai_match_samples": [
@@ -44242,6 +44266,27 @@
         "target_total_goals": 5.0,
         "target_btts": 1,
         "is_training_ready": 1
+      },
+      {
+        "id": 21,
+        "match_id": "50498ebd42df54d671fb",
+        "dataset_version": "1",
+        "created_at": "2026-12-17T23:41:37.374428+00:00",
+        "cutoff_time": "2026-12-18T19:30:00Z",
+        "sport": "Futebol",
+        "competition": "Bundesliga",
+        "season": "2026",
+        "home_team_id": "2be6218d69d398541a",
+        "home_team_name": "FC Bayern München",
+        "away_team_id": "8181209a55f1a2ab46",
+        "away_team_name": "SV Werder Bremen",
+        "feature_json": "{\"analysis_version\":\"1\",\"sample_home\":10,\"sample_away\":10,\"xg_home\":1.65,\"xg_away\":1.75,\"probabilities\":{\"home\":36.6,\"draw\":22.6,\"away\":40.8},\"coverage\":{\"goals\":{\"home\":0,\"away\":0},\"shots\":{\"home\":0,\"away\":7},\"shots_on_target\":{\"home\":0,\"away\":7},\"woodwork\":{\"home\":0,\"away\":0},\"effectivetackles\":{\"home\":0,\"away\":7},\"corners\":{\"home\":0,\"away\":7},\"fouls\":{\"home\":0,\"away\":7},\"saves\":{\"home\":0,\"away\":7},\"player_throws\":{\"home\":0,\"away\":0},\"yellow_cards\":{\"home\":0,\"away\":7},\"red_cards\":{\"home\":0,\"away\":7},\"offsides\":{\"home\":0,\"away\":7},\"goal_kicks\":{\"home\":0,\"away\":0},\"passes_completed\":{\"home\":0,\"away\":7}},\"home\":{\"sample\":10,\"goals_for\":1.6,\"goals_against\":1.5,\"shots\":null,\"shots_sample\":0,\"shots_on_target\":null,\"shots_on_target_sample\":0,\"woodwork\":null,\"woodwork_sample\":0,\"effectivetackles\":null,\"effectivetackles_sample\":0,\"corners\":null,\"corners_sample\":0,\"fouls\":null,\"fouls_sample\":0,\"saves\":null,\"saves_sample\":0,\"player_throws\":null,\"player_throws_sample\":0,\"yellow_cards\":null,\"yellow_cards_sample\":0,\"red_cards\":null,\"red_cards_sample\":0,\"offsides\":null,\"offsides_sample\":0,\"goal_kicks\":null,\"goal_kicks_sample\":0,\"passes_completed\":null,\"passes_completed_sample\":0,\"xg\":null,\"xg_sample\":0},\"away\":{\"sample\":10,\"goals_for\":2.0,\"goals_against\":1.7,\"shots\":17.43,\"shots_sample\":7,\"shots_on_target\":7.29,\"shots_on_target_sample\":7,\"woodwork\":null,\"woodwork_sample\":0,\"effectivetackles\":16.71,\"effectivetackles_sample\":7,\"corners\":4.14,\"corners_sample\":7,\"fouls\":9.14,\"fouls_sample\":7,\"saves\":3.86,\"saves_sample\":7,\"player_throws\":null,\"player_throws_sample\":0,\"yellow_cards\":1.86,\"yellow_cards_sample\":7,\"red_cards\":0.0,\"red_cards_sample\":7,\"offsides\":1.86,\"offsides_sample\":7,\"goal_kicks\":null,\"goal_kicks_sample\":0,\"passes_completed\":513.57,\"passes_completed_sample\":7,\"xg\":null,\"xg_sample\":0},\"markets\":{\"gols\":{\"expected\":3.4,\"total_expected\":3.4,\"line\":3.5,\"lines\":{\"3.5\":44.2},\"under_lines\":{\"3.5\":55.8},\"over\":{\"3.5\":44.2},\"under\":{\"3.5\":55.8},\"over_probability\":44.2,\"under_probability\":55.8,\"exact_total\":{\"0\":3.3,\"1\":11.3,\"2\":19.3,\"3\":21.9,\"4+\":44.2},\"ambas_marcam\":66.8},\"finalizacoes\":{\"home\":null,\"away\":17.43,\"total_expected\":17.43,\"line\":19.5,\"over\":29.9,\"under\":70.1,\"over_probability\":29.9,\"under_probability\":70.1,\"lines\":{\"19.5\":29.9},\"under_lines\":{\"19.5\":70.1}},\"finalizacoes_no_alvo\":{\"home\":null,\"away\":7.29,\"total_expected\":7.29,\"line\":7.5,\"over\":44.4,\"under\":55.6,\"over_probability\":44.4,\"under_probability\":55.6,\"lines\":{\"7.5\":44.4},\"under_lines\":{\"7.5\":55.6}},\"finalizacoes_na_trave\":null,\"desarmes_efetivos\":{\"home\":null,\"away\":16.71,\"total_expected\":16.71,\"line\":19.5,\"over\":24.1,\"under\":75.9,\"over_probability\":24.1,\"under_probability\":75.9,\"lines\":{\"19.5\":24.1},\"under_lines\":{\"19.5\":75.9}},\"escanteios\":{\"home\":null,\"away\":4.14,\"total_expected\":4.14,\"line\":7.5,\"over\":6.0,\"under\":94.0,\"over_probability\":6.0,\"under_probability\":94.0,\"lines\":{\"7.5\":6.0},\"under_lines\":{\"7.5\":94.0}},\"faltas\":{\"home\":null,\"away\":9.14,\"total_expected\":9.14,\"line\":19.5,\"over\":0.1,\"under\":99.9,\"over_probability\":0.1,\"under_probability\":99.9,\"lines\":{\"19.5\":0.1},\"under_lines\":{\"19.5\":99.9}},\"defesas\":{\"home\":null,\"away\":3.86,\"total_expected\":3.86,\"line\":4.5,\"over\":34.4,\"under\":65.6,\"over_probability\":34.4,\"under_probability\":65.6,\"lines\":{\"4.5\":34.4},\"under_lines\":{\"4.5\":65.6}},\"laterais\":null,\"cartoes_amarelos\":{\"home\":null,\"away\":1.86,\"total_expected\":1.86,\"line\":2.5,\"over\":28.5,\"under\":71.5,\"over_probability\":28.5,\"under_probability\":71.5,\"lines\":{\"2.5\":28.5},\"under_lines\":{\"2.5\":71.5}},\"cartoes_vermelhos\":{\"home\":null,\"away\":0.0,\"total_expected\":0.0,\"line\":0.5,\"over\":0.0,\"under\":100.0,\"over_probability\":0.0,\"under_probability\":100.0,\"lines\":{\"0.5\":0.0},\"under_lines\":{\"0.5\":100.0}},\"impedimentos\":{\"home\":null,\"away\":1.86,\"total_expected\":1.86,\"line\":1.5,\"over\":55.5,\"under\":44.5,\"over_probability\":55.5,\"under_probability\":44.5,\"lines\":{\"1.5\":55.5},\"under_lines\":{\"1.5\":44.5}},\"tiros_de_meta\":null,\"passes_certos\":{\"home\":null,\"away\":513.57,\"total_expected\":513.57,\"line\":500.5,\"over\":71.6,\"under\":28.4,\"over_probability\":71.6,\"under_probability\":28.4,\"lines\":{\"500.5\":71.6},\"under_lines\":{\"500.5\":28.4}}},\"projections\":{\"goals\":{\"home\":1.65,\"away\":1.75,\"total\":3.4,\"sample_home\":10,\"sample_away\":10},\"shots\":{\"home\":null,\"away\":17.43,\"total\":null,\"sample_home\":0,\"sample_away\":7},\"shots_on_target\":{\"home\":null,\"away\":7.29,\"total\":null,\"sample_home\":0,\"sample_away\":7},\"woodwork\":{\"home\":null,\"away\":null,\"total\":null,\"sample_home\":0,\"sample_away\":0},\"effectivetackles\":{\"home\":null,\"away\":16.71,\"total\":null,\"sample_home\":0,\"sample_away\":7},\"corners\":{\"home\":null,\"away\":4.14,\"total\":null,\"sample_home\":0,\"sample_away\":7},\"fouls\":{\"home\":null,\"away\":9.14,\"total\":null,\"sample_home\":0,\"sample_away\":7},\"saves\":{\"home\":null,\"away\":3.86,\"total\":null,\"sample_home\":0,\"sample_away\":7},\"player_throws\":{\"home\":null,\"away\":null,\"total\":null,\"sample_home\":0,\"sample_away\":0},\"yellow_cards\":{\"home\":null,\"away\":1.86,\"total\":null,\"sample_home\":0,\"sample_away\":7},\"red_cards\":{\"home\":null,\"away\":0.0,\"total\":null,\"sample_home\":0,\"sample_away\":7},\"offsides\":{\"home\":null,\"away\":1.86,\"total\":null,\"sample_home\":0,\"sample_away\":7},\"goal_kicks\":{\"home\":null,\"away\":null,\"total\":null,\"sample_home\":0,\"sample_away\":0},\"passes_completed\":{\"home\":null,\"away\":513.57,\"total\":null,\"sample_home\":0,\"sample_away\":7}}}",
+        "target_home_goals": null,
+        "target_away_goals": null,
+        "target_result": null,
+        "target_total_goals": null,
+        "target_btts": null,
+        "is_training_ready": 0
       }
     ],
     "ai_player_samples": [],
