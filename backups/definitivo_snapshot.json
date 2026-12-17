@@ -1,11 +1,11 @@
 {
   "format": "definitivo-db-snapshot-v5",
-  "created_at": "2026-12-17T23:39:42.505827+00:00",
+  "created_at": "2026-12-17T23:40:37.294715+00:00",
   "tables": {
     "schema_meta": [
       {
         "key": "data_quality_v4",
-        "value": "2026-12-17T23:39:19.245454+00:00"
+        "value": "2026-12-17T23:40:36.392112+00:00"
       },
       {
         "key": "schema",
@@ -46,7 +46,7 @@
         "sport": "Futebol",
         "name": "FC Bayern München",
         "normalized_name": "bayern munchen",
-        "updated_at": "2026-12-17T23:39:22.331963+00:00"
+        "updated_at": "2026-12-17T23:40:37.048070+00:00"
       },
       {
         "id": "8181209a55f1a2ab46",
@@ -144,7 +144,7 @@
         "sport": "Futebol",
         "name": "FC Augsburg",
         "normalized_name": "augsburg",
-        "updated_at": "2026-12-17T23:39:22.390755+00:00"
+        "updated_at": "2026-12-17T23:40:37.047971+00:00"
       },
       {
         "id": "50f6b971769258b9c1",
@@ -2638,6 +2638,26 @@
         "source": "Football-Data.org",
         "provider_match_id": "567385",
         "updated_at": "2026-12-17T23:39:22.900609+00:00"
+      },
+      {
+        "id": "565819",
+        "sport": "Futebol",
+        "competition": "Bundesliga",
+        "season": "2026",
+        "start_time": "2026-10-10T13:30:00Z",
+        "status": "FINISHED",
+        "minute": null,
+        "home_id": "01fe9c9db8edf60ba6",
+        "home_name": "FC Augsburg",
+        "home_short": "FCA",
+        "away_id": "2be6218d69d398541a",
+        "away_name": "FC Bayern München",
+        "away_short": "FCB",
+        "home_score": 2,
+        "away_score": 2,
+        "source": "Football-Data.org",
+        "provider_match_id": "565819",
+        "updated_at": "2026-12-17T23:40:37.048118+00:00"
       }
     ],
     "match_sources": [
@@ -2982,6 +3002,12 @@
         "source": "Football-Data.org",
         "provider_match_id": "567385",
         "updated_at": "2026-12-17T23:39:22.900719+00:00"
+      },
+      {
+        "match_id": "565819",
+        "source": "Football-Data.org",
+        "provider_match_id": "565819",
+        "updated_at": "2026-12-17T23:40:37.048242+00:00"
       }
     ],
     "diagnostics": [
@@ -3008,8 +3034,8 @@
       {
         "provider": "Football-Data.org",
         "day_utc": "2026-12-17",
-        "calls": 1,
-        "last_call": "2026-12-17T23:39:20.584548+00:00",
+        "calls": 2,
+        "last_call": "2026-12-17T23:40:37.042762+00:00",
         "remaining_day": null,
         "remaining_minute": null
       }
@@ -3019,6 +3045,11 @@
         "id": 1,
         "provider": "Football-Data.org",
         "created_at": "2026-12-17T23:39:20.584548+00:00"
+      },
+      {
+        "id": 2,
+        "provider": "Football-Data.org",
+        "created_at": "2026-12-17T23:40:37.042762+00:00"
       }
     ]
   }
