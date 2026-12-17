@@ -1,6 +1,6 @@
 {
   "format": "definitivo-db-snapshot-v5",
-  "created_at": "2026-12-17T23:40:57.986184+00:00",
+  "created_at": "2026-12-17T23:41:00.487042+00:00",
   "tables": {
     "schema_meta": [
       {
@@ -15176,6 +15176,15 @@
         "status": "ERROR",
         "message": "FotMob detalhes: HTTP 403: {'code': 'TURNSTILE_SILENT'}",
         "created_at": "2026-12-17T23:40:57.632826+00:00"
+      },
+      {
+        "id": 18,
+        "match_id": "4056cfabb93a019dce68",
+        "source": "FotMob",
+        "stage": "diagnostico_jogadores",
+        "status": "ERROR",
+        "message": "FotMob detalhes: HTTP 403: {'code': 'TURNSTILE_SILENT'}",
+        "created_at": "2026-12-17T23:41:00.088689+00:00"
       }
     ],
     "api_usage": [
@@ -15190,8 +15199,8 @@
       {
         "provider": "ESPN",
         "day_utc": "2026-12-17",
-        "calls": 17,
-        "last_call": "2026-12-17T23:40:57.570798+00:00",
+        "calls": 20,
+        "last_call": "2026-12-17T23:41:00.034337+00:00",
         "remaining_day": null,
         "remaining_minute": null
       }
@@ -15296,6 +15305,21 @@
         "id": 20,
         "provider": "ESPN",
         "created_at": "2026-12-17T23:40:57.570798+00:00"
+      },
+      {
+        "id": 21,
+        "provider": "ESPN",
+        "created_at": "2026-12-17T23:40:59.523095+00:00"
+      },
+      {
+        "id": 22,
+        "provider": "ESPN",
+        "created_at": "2026-12-17T23:40:59.740565+00:00"
+      },
+      {
+        "id": 23,
+        "provider": "ESPN",
+        "created_at": "2026-12-17T23:41:00.034337+00:00"
       }
     ],
     "ai_match_samples": [
@@ -15465,6 +15489,27 @@
         "target_result": "HOME",
         "target_total_goals": 3.0,
         "target_btts": 1,
+        "is_training_ready": 1
+      },
+      {
+        "id": 9,
+        "match_id": "4056cfabb93a019dce68",
+        "dataset_version": "1",
+        "created_at": "2026-12-17T23:41:00.139591+00:00",
+        "cutoff_time": "2026-11-22T16:30:00Z",
+        "sport": "Futebol",
+        "competition": "Bundesliga",
+        "season": "2026",
+        "home_team_id": "8181209a55f1a2ab46",
+        "home_team_name": "SV Werder Bremen",
+        "away_team_id": "a93d7cd5a504ad3b4f",
+        "away_team_name": "Hamburger SV",
+        "feature_json": "{\"analysis_version\":\"1\",\"sample_home\":6,\"sample_away\":0,\"xg_home\":2.0,\"xg_away\":1.5,\"probabilities\":{\"home\":49.4,\"draw\":21.6,\"away\":29.0},\"coverage\":{\"goals\":{\"home\":0,\"away\":0},\"shots\":{\"home\":0,\"away\":0},\"shots_on_target\":{\"home\":0,\"away\":0},\"woodwork\":{\"home\":0,\"away\":0},\"effectivetackles\":{\"home\":0,\"away\":0},\"corners\":{\"home\":0,\"away\":0},\"fouls\":{\"home\":0,\"away\":0},\"saves\":{\"home\":0,\"away\":0},\"player_throws\":{\"home\":0,\"away\":0},\"yellow_cards\":{\"home\":0,\"away\":0},\"red_cards\":{\"home\":0,\"away\":0},\"offsides\":{\"home\":0,\"away\":0},\"goal_kicks\":{\"home\":0,\"away\":0},\"passes_completed\":{\"home\":0,\"away\":0}},\"home\":{\"sample\":6,\"goals_for\":2.0,\"goals_against\":1.5,\"shots\":null,\"shots_sample\":0,\"shots_on_target\":null,\"shots_on_target_sample\":0,\"woodwork\":null,\"woodwork_sample\":0,\"effectivetackles\":null,\"effectivetackles_sample\":0,\"corners\":null,\"corners_sample\":0,\"fouls\":null,\"fouls_sample\":0,\"saves\":null,\"saves_sample\":0,\"player_throws\":null,\"player_throws_sample\":0,\"yellow_cards\":null,\"yellow_cards_sample\":0,\"red_cards\":null,\"red_cards_sample\":0,\"offsides\":null,\"offsides_sample\":0,\"goal_kicks\":null,\"goal_kicks_sample\":0,\"passes_completed\":null,\"passes_completed_sample\":0,\"xg\":null,\"xg_sample\":0},\"away\":{\"sample\":0,\"goals_for\":null,\"goals_against\":null,\"shots\":null,\"shots_sample\":0,\"shots_on_target\":null,\"shots_on_target_sample\":0,\"woodwork\":null,\"woodwork_sample\":0,\"effectivetackles\":null,\"effectivetackles_sample\":0,\"corners\":null,\"corners_sample\":0,\"fouls\":null,\"fouls_sample\":0,\"saves\":null,\"saves_sample\":0,\"player_throws\":null,\"player_throws_sample\":0,\"yellow_cards\":null,\"yellow_cards_sample\":0,\"red_cards\":null,\"red_cards_sample\":0,\"offsides\":null,\"offsides_sample\":0,\"goal_kicks\":null,\"goal_kicks_sample\":0,\"passes_completed\":null,\"passes_completed_sample\":0,\"xg\":null,\"xg_sample\":0},\"markets\":{\"gols\":{\"expected\":3.5,\"total_expected\":3.5,\"line\":3.5,\"lines\":{\"3.5\":46.3},\"under_lines\":{\"3.5\":53.7},\"over\":{\"3.5\":46.3},\"under\":{\"3.5\":53.7},\"over_probability\":46.3,\"under_probability\":53.7,\"exact_total\":{\"0\":3.0,\"1\":10.6,\"2\":18.5,\"3\":21.6,\"4+\":46.3},\"ambas_marcam\":67.2},\"finalizacoes\":null,\"finalizacoes_no_alvo\":null,\"finalizacoes_na_trave\":null,\"desarmes_efetivos\":null,\"escanteios\":null,\"faltas\":null,\"defesas\":null,\"laterais\":null,\"cartoes_amarelos\":null,\"cartoes_vermelhos\":null,\"impedimentos\":null,\"tiros_de_meta\":null,\"passes_certos\":null},\"projections\":{\"goals\":{\"home\":2.0,\"away\":1.5,\"total\":3.5,\"sample_home\":6,\"sample_away\":0},\"shots\":{\"home\":null,\"away\":null,\"total\":null,\"sample_home\":0,\"sample_away\":0},\"shots_on_target\":{\"home\":null,\"away\":null,\"total\":null,\"sample_home\":0,\"sample_away\":0},\"woodwork\":{\"home\":null,\"away\":null,\"total\":null,\"sample_home\":0,\"sample_away\":0},\"effectivetackles\":{\"home\":null,\"away\":null,\"total\":null,\"sample_home\":0,\"sample_away\":0},\"corners\":{\"home\":null,\"away\":null,\"total\":null,\"sample_home\":0,\"sample_away\":0},\"fouls\":{\"home\":null,\"away\":null,\"total\":null,\"sample_home\":0,\"sample_away\":0},\"saves\":{\"home\":null,\"away\":null,\"total\":null,\"sample_home\":0,\"sample_away\":0},\"player_throws\":{\"home\":null,\"away\":null,\"total\":null,\"sample_home\":0,\"sample_away\":0},\"yellow_cards\":{\"home\":null,\"away\":null,\"total\":null,\"sample_home\":0,\"sample_away\":0},\"red_cards\":{\"home\":null,\"away\":null,\"total\":null,\"sample_home\":0,\"sample_away\":0},\"offsides\":{\"home\":null,\"away\":null,\"total\":null,\"sample_home\":0,\"sample_away\":0},\"goal_kicks\":{\"home\":null,\"away\":null,\"total\":null,\"sample_home\":0,\"sample_away\":0},\"passes_completed\":{\"home\":null,\"away\":null,\"total\":null,\"sample_home\":0,\"sample_away\":0}}}",
+        "target_home_goals": 4.0,
+        "target_away_goals": 0.0,
+        "target_result": "HOME",
+        "target_total_goals": 4.0,
+        "target_btts": 0,
         "is_training_ready": 1
       }
     ]
